@@ -15,7 +15,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-        python-version: '3.11'
+          python-version: '3.11'
       # Stage 3: Install Dependencies & Linter
       - name: Install Dependencies & Linter
         run: |
@@ -33,6 +33,6 @@ jobs:
           test_calculator.py
       - name: Upload Build Artifact
         uses: actions/upload-artifact@v4
-with:
-name: release-package
-path: app-build-*.zip
+        with:
+          name: release-package
+          path: app-build-*.zip
